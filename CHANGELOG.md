@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.7.9] - 2026-12-28
+
+### Changed
+- Words with no vowel are no longer accepted: 17 in English (BRR, HMM,
+  PSST, TSK...) and 12 in French (PFFT, HTTP, WWW...).
+
 ## [1.7.8] - 2026-12-16
 
 ### Changed
